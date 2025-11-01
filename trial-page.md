@@ -16,5 +16,3 @@
 | 14 | How should the device switch/continue in the model?       | Dynamic blinking pattern                           |           | ✅        |            |
 | 15 | How strong should the model be?                           | Durable for repeated usage                         |           | ✅        | ✅          |
 | 16 | What type of function should the model switch on?         | Colourful toggling                                 |           | ✅        |            |
-
-✅ = Yes
