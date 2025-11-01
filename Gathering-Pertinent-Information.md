@@ -1,5 +1,4 @@
-**``Gathering Pertinent Information``**
-## Mechanical Components and Mechanisms Reference
+## GATHERING PERTINENT INFORMATION
 
 | SL.NO | Components Used (Electronics/Mechanical)                                                                 | Mechanisms Involved                        | Links                                                                 |
 |-------|----------------------------------------------------------------------------------------------------------|--------------------------------------------|-----------------------------------------------------------------------|
