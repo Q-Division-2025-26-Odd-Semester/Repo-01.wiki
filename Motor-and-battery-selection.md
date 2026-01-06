@@ -50,4 +50,13 @@ THE MOTOR SELECTED IS A 60 RPM DC GEARED MOTOR WHICH CAN PRODUCE A TORQUE OF 0.4
 
 # 7.2 BATTERY CALCULATIONS
 
-# 
+# BATTERY SIZING FOR GEAR MOTOR 
+
+From motor sizing calculations,
+
+Current rating of 60 RPM gear motor = 130 mA = 0.13 A
+
+Supply voltage = 12 V
+
+Operating time (assumed):t=4 hours
+
