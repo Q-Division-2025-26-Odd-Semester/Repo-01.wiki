@@ -122,3 +122,29 @@ Motor current:I=p/v​=121.48​
 
 # THEREFORE:
 THE MOTOR SELECTED IS A 30 RPM DC GEARED MOTOR WHICH CAN PRODUCE A TORQUE OF 0.7 N-m AND HAS A CURRENT RATING OF 120 mA.
+
+# 7.2 BATTERY CALCULATIONS
+
+BATTERY SIZING FOR PULLEY MOTOR (30 RPM):
+
+From motor sizing calculations,
+
+Current rating of 30 RPM pulley motor = 120 mA = 0.12 A
+
+Supply voltage = 12 V
+
+Operating time (assumed):t=4 hours
+
+Battery capacity required:Battery capacity (Ah)=I×t
+
+=0.12×4=0.48 Ah
+
+Battery capacity (including 30% safety margin):Required Ah=0.48×1.3
+
+=0.624 Ah
+
+# THEREFORE:
+
+One-line conclusion (optional):
+
+A 12 V battery with a minimum capacity of 1 Ah is sufficient for continuous operation of the pulley motor with adequate safety margin.
