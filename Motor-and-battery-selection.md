@@ -48,7 +48,7 @@ I=0.13 A
 THE MOTOR SELECTED IS A 60 RPM DC GEARED MOTOR WHICH CAN PRODUCE A TORQUE OF 0.4 N-m AND HAS A CURRENT RATING OF 130 mA.
 
 
-# 7.2 BATTERY CALCULATIONS
+# 7.1 BATTERY CALCULATIONS
 
 # BATTERY SIZING FOR GEAR MOTOR 
 
@@ -76,7 +76,7 @@ One-line conclusion
 
 A 12 V battery with a minimum capacity of 1 Ah is selected to supply sufficient current to the 60 RPM gear motor with an adequate safety margin.
 
-# 7.1 MOTOR SIZING CALCULATIONS
+# 7.2 MOTOR SIZING CALCULATIONS
 
 # PULLEY MOTOR CALCULATIONS (30 RPM DC MOTOR):
 
